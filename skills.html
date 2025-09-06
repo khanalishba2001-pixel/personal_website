@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills - My Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    
+    .progress-bar {
+      height: 1rem;
+      border-radius: 0.5rem;
+      width: 0;
+      animation: fillBar 1.5s forwards;
+    }
+
+    @keyframes fillBar {
+      to {
+        width: var(--progress);
+      }
+    }
+
+    
+    .skill-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .skill-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+
+  <nav class="bg-gradient-to-r from-indigo-500 to-purple-600 text-white px-6 py-4 flex justify-between items-center fixed w-full top-0 z-50 shadow-md">
+    <a href="index.html" class="text-xl font-bold"></a>
+    <ul class="flex space-x-6">
+      <li><a href="index.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="about.html" class="hover:text-yellow-400 transition">About</a></li>
+      <li><a href="interests.html" class="hover:text-yellow-400 transition">Interests</a></li>
+      <li><a href="skills.html" class="hover:text-yellow-400 transition">Skills</a></li>
+      <li><a href="contact.html" class="hover:text-yellow-400 transition">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <main class="pt-24 max-w-5xl mx-auto px-6">
+
+    <h1 class="text-4xl font-bold text-center mb-12">My Skills</h1>
+
+    
+    <section class="mb-12">
+      <h2 class="text-2xl font-semibold mb-6">Technical Skills</h2>
+      <div class="space-y-6">
+        
+        <div>
+          <div class="flex justify-between mb-1">
+            <span>Front-End Development(HTML,CSS,JavaScript)</span>
+            <span>85%</span>
+          </div>
+          <div class="bg-gray-300 rounded-full">
+            <div class="progress-bar bg-indigo-500" style="--progress: 90%;"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between mb-1">
+            <span>Python</span>
+            <span>60%</span>
+          </div>
+          <div class="bg-gray-300 rounded-full">
+            <div class="progress-bar bg-purple-500" style="--progress: 85%;"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between mb-1">
+            <span>Java</span>
+            <span>70%</span>
+          </div>
+          <div class="bg-gray-300 rounded-full">
+            <div class="progress-bar bg-yellow-400" style="--progress: 75%;"></div>
+          </div>
+        </div>
+
+        
+
+        <div>
+          <div class="flex justify-between mb-1">
+            <span>Technical Support</span>
+            <span>80%</span>
+          </div>
+          <div class="bg-gray-300 rounded-full">
+            <div class="progress-bar bg-pink-500" style="--progress: 80%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="text-2xl font-semibold mb-6">Soft & Creative Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="skill-card bg-white p-6 rounded-lg shadow-lg text-center">
+          <p class="text-xl mb-2">Photography 📸</p>
+        </div>
+        <div class="skill-card bg-white p-6 rounded-lg shadow-lg text-center">
+          <p class="text-xl mb-2">Reading 📚</p>
+        </div>
+        <div class="skill-card bg-white p-6 rounded-lg shadow-lg text-center">
+          <p class="text-xl mb-2">Trying New Foods 🍲</p>
+        </div>
+        <div class="skill-card bg-white p-6 rounded-lg shadow-lg text-center">
+          <p class="text-xl mb-2">Teamwork 🤝</p>
+        </div>
+        <div class="skill-card bg-white p-6 rounded-lg shadow-lg text-center">
+          <p class="text-xl mb-2">Communication 💬</p>
+        </div>
+        <div class="skill-card bg-white p-6 rounded-lg shadow-lg text-center">
+          <p class="text-xl mb-2">Problem Solving 🧠</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="bg-gray-900 text-white text-center py-6 mt-12">
+    <p class="mb-2">© 2025 My Website</p>
+    <a href="https://www.linkedin.com/in/alishbafawad" target="_blank" 
+       class="text-indigo-400 hover:text-indigo-200 font-semibold">
+       Connect with me on LinkedIn
+    </a>
+  </footer>
+
+</body>
+</html>
